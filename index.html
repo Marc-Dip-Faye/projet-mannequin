@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="inscription.css">
+    <link rel="stylesheet" href="decouvrir.css">
+    <link rel="stylesheet" href="information.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Inscription -->
+    <div class="container">
+        <div class="left-inscription">
+            <img src="" alt="">
+        </div>
+        <div class="right-inscription">
+            <h1><span class="model">MODEL</span><span class="face">FACE</span></h1>
+            <div class="ligne"></div>
+            <div id="after-title">LA PLATEFORME DES TALENTS DE DEMAIN</div>
+            <span id="bienvenue">BIENVENUE</span>
+            <p>Connectez-vous à votre compte</p>
+
+            <label id="mails">Adresse e-mail</label>
+            <i class="fa-solid fa-envelope maill" style="color: rgb(209, 203, 203);"></i>
+            <input  type="email" id="champp" placeholder="Entrez votre adresse e-mail" required>
+
+            <label id="password">Mot de passe</label>
+            <i class="fa-solid fa-lock pass" style="color: rgb(209, 203, 203);"></i>
+            <input type="password" id="champ2" placeholder="Entrez votre mot de passe" required>
+
+            <div class="forgetpassword"><a href="">Mot de passe oublié ?</a></div>
+            <div class="connexion" onclick="login()">SE CONNECTER</div>
+
+            <div class="contain-trait">
+                <div class="div"></div>
+                <div class="ou">OU</div class="div">
+                <div class="div"></div>
+            </div>
+
+            <div class="google">SE CONNECTER AVEC GOOGLE</div>
+            <div class="pasdecompte">Pas encore de compte ? <a href="#" class="inscrire">S'inscrire</a></div>
+        </div>
+    </div>
+
+    <!-- Remplissage information Personnelle -->
+    <div class="container2">
+        <div class="left-inscription2">
+            <img src="" alt="">
+        </div>
+        <div class="right-inscription2">
+            <h1 style="font-size: 6rem; color: #AF863A;">INSCRIPTION</h1>
+            <span id="bienvenue2">BIENVENUE</span>
+            <p>Veuillez remplir vos informations personnelles</p>
+
+            <label id="prenom2">PRÉNOM</label>
+            <input  type="text" id="prenom" placeholder="Entrez votre prénom">
+            <label id="nom2">Nom</label>
+            <input  type="text" id="nom" placeholder="Entrez votre nom">
+            <label id="nom2">Âge</label>
+            <input  type="number" id="age" placeholder="Entrez votre âge">
+            <label id="mail2">E-MAIL</label>
+            <input  type="mail" id="mail" placeholder="Entrez adresse mail">
+            <label id="motdepasse">MOT DE PASSE</label>
+            <input  type="password" id="motdepass" placeholder="Entrez adresse mot de passe">
+    
+            <div class="google2" onclick="register()">CRÉER UN COMPTE</div>
+        </div>
+    </div>
+    <!-- fin -->
+
+    <!-- ACCUEIL -->
+    <div class="container-index">
+        <header>
+            <div class="logo">
+                <span class="model">MODEL</span><span class="face">FACE</span>
+            </div>
+            <ul>
+                <li><a href="">ACCUEIL</a></li>
+                <li><a href="">DÉCOUVRIR</a></li>
+                <li><a href="">AGENCES</a></li>
+                <li><a href="">A PROPOS</a></li>
+                <li><a href="">CONTACT</a></li>
+            </ul>
+            <div class="contain-connexion-index">
+                <div class="connexion-index" style="cursor: pointer;">SE CONNECTER</div>
+                <div class="inscription-index" style="cursor: pointer;">S'INSCRIRE</div>
+            </div>
+        </header>
+        <main> 
+            <div class="baniere">
+                <div class="left-index">
+                    <!-- img -->
+                </div>
+                <div class="right-index">
+                    <div style="font-size: 1.2rem; color: #AF863A; padding-top: 5rem; padding-left: 2rem;">LA OÙ LES TALENTS</div>
+                    <div style="font-size: 3rem; color: #FFF7E6; padding-left: 2rem; padding-top: 0.5rem;">PRENNENT VIE</div>
+                    <div class="ligne"></div>
+                    <div class="contain-texte">
+                        <article style="font-size: 1.2rem; color: #FFF7E6;">ModelFace est la plateforme qui connecte les mannequins les agents et les professionnels de la mode</article>
+                    </div>
+                    <div class="container-btn-index">
+                        <div class="decouvrir">DÉCOUVRIR</div>
+                        <div class="rejoindre">REJOINDRE MODELFACE</div>
+                    </div>
+                </div>
+            </div>
+            <div class="potenciel">
+                    <div><div>5K +</div><span style="color: #FFF7E6;">MANNEQUINS</span></div>
+                    <div><div>300K +</div><span style="color: #FFF7E6;">AGENCES</span></div>
+                    <div><div>2K +</div><span style="color: #FFF7E6;">OFFRES</span></div>
+                    <div><div>50K +</div><span style="color: #FFF7E6;">PAYS</span></div>
+            </div>
+            <div class="slider">
+                    <div class="titre" align="center" style="padding-top: 15px;">DÉCOUVREZ LES TALENS</div>
+                <div class="container-photos-index">
+                    
+                    <div class="photos-index">
+                        <div class="photo1"></div>
+                        <div class="photo2"></div>
+                        <div class="photo3"></div>
+                        <div class="photo4"></div> 
+                        <div class="photo5"></div>
+                        <div class="photo1"></div>
+                        <div class="photo2"></div>
+                        <div class="photo3"></div>
+                        <div class="photo4"></div> 
+                        <div class="photo5"></div>
+                        <div class="photo1"></div>
+                        <div class="photo2"></div>
+                        <div class="photo3"></div>
+                        <div class="photo4"></div> 
+                        <div class="photo5"></div>
+                        <div class="photo1"></div>
+                        <div class="photo2"></div>
+                        <div class="photo3"></div>
+                        <div class="photo4"></div> 
+                        <div class="photo5"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- DÉCOUVRIR -->
+     <!-- <div class="container-decouvrir">
+            <header>
+                <div class="logo">
+                    <span class="model">MODEL</span><span class="face">FACE</span>
+                </div>
+                <ul>
+                    <li><a href="">ACCUEIL</a></li>
+                    <li><a href="">DÉCOUVRIR</a></li>
+                    <li><a href="">AGENCES</a></li>
+                    <li><a href="">A PROPOS</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+                <div class="contain-connexion-index">
+                    <div class="btn-espace-marque">ESPACE MARQUE</div>
+                </div>
+            </header> -->
+            <!-- <main class="main-decouvrir">
+                <div class="sidebar-decouvrir">
+                    <div class="contain-texte-decouvrir">
+                        <div class="filtre">FILTRES</div>
+                        <div class="reutilisable">RÉUTILISABLE</div>
+                    </div>
+                    <div class="ligne-decouvrir"></div>
+                    <div class="contain-sexe-decouvrir">
+                        <div class="sexe">SEXE</div> 
+                        <input type="checkbox" id="homme" name="homme">
+                        <label for="homme" id="homme-label">HOMME</label> <br>
+                        <input type="checkbox" id="femme" name="femme">
+                        <label for="femme" id="femme-label">FEMME</label> <br>
+                        <input type="checkbox" id="autre" name="autre">
+                        <label for="autre" id="autre-label">AUTRE</label>
+                    </div>
+                    <div class="contain-pays-decouvrir">
+                        <div class="pays">PAYS</div>
+                        <select name="pays" id="pays">
+                            <option value="france">FRANCE</option>
+                            <option value="italie">ITALIE</option>
+                            <option value="espagne">ESPAGNE</option>
+                            <option value="usa">USA</option>
+                            <option value="royaume-uni">ROYAUME-UNI</option>
+                        </select>
+                        <div class="ville">VILLE</div>
+                        <select name="ville" id="ville">
+                            <option value="paris">PARIS</option>
+                            <option value="milan">MILAN</option>
+                            <option value="madrid">MADRID</option>
+                            <option value="new-york">NEW-YORK</option>
+                            <option value="londres">LONDRES</option>
+                        </select>
+                        <div class="age">ÂGE</div>
+                        <span class="age-min">16</span> <input type="range" id="age" name="age" min="16" max="30"> <span class="age-max">30</span>
+                        <div class="taille">TAILLE</div>
+                        <input type="number" id="taille-min" name="taille-min" min="150" max="200" placeholder="MIN">
+                        <input type="number" id="taille-max" name="taille-max" min="150" max="200" placeholder="MAX"> <span style="padding-left: 0.5rem; font-size: 1.4rem; color: #fff;">cm</span>
+                    </div>
+                    <div class="liste-critere-decouvrir">
+                        <label class="yeux">COULEUR DES YEUX</label>
+                        <select name="choix" id="critere">
+                            <option value="Noir"></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                        </select>
+                    </div>
+                    <div class="liste-critere-decouvrir">
+                        <label class="cheveux">COULEUR DE CHEVEUX</label>
+                        <select name="choix" id="critere">
+                            <option value="Noir">Noir</option>
+                            <option value=""></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                        </select>
+                    </div>
+                    <div class="liste-critere-decouvrir">
+                        <label class="cheveux">COULEUR DE CHEVEUX</label>
+                        <select name="choix" id="critere">
+                            <option value="Noir">Noir</option>
+                            <option value=""></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                        </select>
+                    </div>
+                    <div class="liste-critere-decouvrir">
+                        <label class="cheveux">COULEUR DE CHEVEUX</label>
+                        <select name="choix" id="critere">
+                            <option value="Noir">Noir</option>
+                            <option value=""></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                            <option value=""></option>
+                        </select>
+                    </div>
+                    <div class="application-filtre">
+                        Appliquez les filtres
+                    </div>
+                </div>
+                <div class="corps-decouvrir"></div>
+            </main> -->
+     <!-- </div> -->
+      <script src="script.js"></script>
+</body>
+</html>

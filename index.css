@@ -1,0 +1,215 @@
+.container-index{
+    height: 100vh;
+    background-color: black;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    height: 5rem;
+    background-color: #141311;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16rem;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 1rem;
+}
+.model{
+    font-size: 3rem;
+    color: #FFF7E6;
+    font-weight: bold;
+}
+.face{
+    font-size: 3rem;
+    color: #AF863A;
+    font-weight: bold;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 3.5rem;
+}
+ul li a{
+    color: #FFF7E6;
+    text-decoration: none;
+}
+.contain-connexion-index{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    gap: 1rem;
+}
+.connexion-index{
+    color: #FFF7E6;
+    text-decoration: none;
+    font-size: 1.5rem;
+    /* margin-left: 1rem; */
+}
+.inscription-index{
+    height: 3rem;
+    width: 10rem;
+    margin-left: 1rem;
+    color: #FFF7E6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    border: 2px solid #AF863A;
+}
+.baniere{
+    display: flex;
+}
+.baniere .left-index{
+    width: 35%;
+    height: 28.5rem;
+    background-image: url(https://i.pinimg.com/1200x/c3/9c/51/c39c518f80746eefd296d449b8c51563.jpg);
+    background-size: cover;
+    background-position: 30px -100px;
+    background-repeat: no-repeat;
+}
+.baniere .right-index{
+    width: 65%;
+    background-color: black;
+    padding-top: 4rem;
+}
+.ligne{
+    width: 21.2rem;
+    height: 2px;
+    background-color: #AF863A;
+    margin-top: 1.5rem;
+    margin-left: 2.1rem;
+}
+.contain-texte{
+    display: flex;
+    margin-top: 1.5rem;
+    margin-left: 2.1rem;
+    height: 3rem;
+    width: 28rem;
+    /* border: 2px solid black */
+}
+.container-btn-index{
+    display: flex;
+    align-items: center;
+    margin-top: 1.5rem;
+    margin-left: 2.1rem;
+    gap: 1.5rem;
+}
+.decouvrir{
+    height: 3.5rem;
+    width: 14rem;
+    background-color: #AF863A;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* font-size: 1.8rem; */
+    border-radius: 5px;
+}
+.rejoindre{
+    height: 3.5rem;
+    width: 14rem;
+    border: 2px solid #AF863A;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* font-size: 1.8rem; */
+    border-radius: 5px;
+    margin-left: 1rem;
+}
+.potenciel{
+    display: flex;
+    justify-content: center;
+    gap: 20rem;
+    background-color: black;
+    width: 100%;
+    height: 4.5rem;
+    margin-top: 5px;
+    background-color: #0F0F0F;
+}
+.potenciel > div > div{
+    font-size: 2.7rem;
+    color: #AF863A;
+}
+.container-photos-index{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+    width: max-content;
+    animation: move 30s linear infinite;
+}
+.titre{
+    font-size: 1.5rem;
+    color: #AF863A;
+}
+.photos-index{
+    display: flex;
+    gap: 2.5rem;
+}
+.photo1{
+    width: 20rem;
+    height: 17.8rem;
+    background-image: url(https://i.pinimg.com/736x/0f/20/c7/0f20c7fcd32ffd3e32c4f175307e0982.jpg);
+    border: 2px solid rgb(220, 220, 220);
+    background-size: cover;
+    background-position: center;
+}
+.photo2{
+    width: 20rem;
+    height: 17.8rem;
+    background-image: url(https://i.pinimg.com/736x/3e/c8/9a/3ec89a4ddc4377d17b7c9c9443f2a848.jpg);
+    border: 2px solid #c72525;
+    background-size: cover;
+}
+.photo3{
+    width: 20rem;
+    height: 17.8rem;
+    background-image: url(https://i.pinimg.com/736x/6b/2f/92/6b2f9209fee2f982ac0ead2ee2824523.jpg);
+    border: 2px solid #e1b60a;
+    background-size: cover;
+    background-position: center;
+}
+.photo4{
+    width: 20rem;
+    height: 17.8rem;
+    background-image: url(https://i.pinimg.com/1200x/b1/60/3a/b1603a5f9156e9f5e1b2af53a5cf22d1.jpg);
+    border: 2px solid #f68e05;
+    background-size: cover;
+    background-position: center;
+}
+.photo5{
+    width: 20rem;
+    height: 17.8rem;
+    background-image: url(https://i.pinimg.com/736x/41/f3/84/41f384f034a337ba31fe2411c1ea6fe2.jpg);
+    border: 2px solid #fff;
+    background-size: cover;
+    background-position: center;
+}
+.slider{
+    overflow: hidden;
+    width: 98%;
+    margin-left: 1%;
+}
+@keyframes move {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+
+
+

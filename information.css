@@ -1,0 +1,88 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container2{
+    height: 100vh;
+    background-color: gray;
+    display: flex;
+}
+.left-inscription2{
+    width: 40%;
+    height: 100%;
+    background-image: url(https://i.pinimg.com/1200x/2e/e6/43/2ee6435796edb82909411b6d9b780567.jpg); 
+    background-size: cover;
+}
+.right-inscription2{
+    width: 60%;
+    height: 100%;
+    background-color: rgb(24, 24, 24);
+    /* background-color: black; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    padding-top: 1rem;
+    position: relative;
+}
+.right-inscription2 h1{
+    font-size: 4rem;
+    text-align: center;
+    padding-top: 1rem;
+}
+
+.right-inscription2 .face2{
+    color: #AF863A;
+}
+.right-inscription2 #after-title2{
+    font-size: 1rem;
+}
+#bienvenue2{
+    padding-top: 1rem;
+    font-size: 3rem;
+}
+.right-inscription2 p{
+    padding-top: 1.5rem;
+    font-size: larger;
+}
+#prenom2, #nom2, #mail2, #motdepasse{
+    padding-top: 1.5rem;
+    padding-right: 26rem;
+}
+#motdepasse{
+    padding-left: 2rem;
+}
+#prenom, #nom, #age, #mail, #motdepass{
+    background: none;
+    border: 2px solid #D9D9D9;
+    height: 3.5rem;
+    margin-left: 1rem;
+    margin-top: 10px;
+    width: 32rem;
+    border-radius: 10px;
+    opacity: 0.3;
+}
+
+
+#champ2-2::placeholder, #prenom2::placeholder{
+    color: #fff;
+    font-size: 1rem;  
+    padding-left: 1rem;
+}
+
+.google2{
+    border-radius: 10px;
+    margin-top: 2rem;
+    height: 3.5rem;
+    width: 32rem;
+    margin-left: 1rem;
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #D9D9D9;
+    font-size: 1.5rem;
+    color: #fff;
+    cursor: pointer;
+}
