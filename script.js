@@ -35,8 +35,7 @@ fetch("users.json")
   .then(data => {
       users = data;
       isLoaded = true;
-      console.log("JSON chargé :", users);
-  })
+})
 
 function register() {
     let mail = document.getElementById("mail").value;
@@ -57,6 +56,41 @@ function login() {
         u.mail === mail && u.motdepass === motdepass
     );
 
-    if (userFound) alert("Connexion réussie !");
+    if (userFound){
+        alert("Connexion réussie !");
+        index.style.display = "block";
+        inscription.style.display = "none";
+        informationPerso.style.display = "none"
+        document.querySelector(".contain-connexion-index").style.display = "none";
+    }
     else alert("Email ou mot de passe incorrect");
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// rafétale
